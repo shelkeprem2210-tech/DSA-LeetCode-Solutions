@@ -1,4 +1,3 @@
-
 # DSA & LeetCode Solutions
 
 Welcome to my DSA practice repository!
@@ -8,9 +7,11 @@ regularly on LeetCode to improve my problem-solving
 skills and prepare for technical interviews.
 
 ## Language Used
+
 - C++
 
 ## Topics Covered
+
 - Arrays
 - Strings
 - Hashing
@@ -23,9 +24,13 @@ skills and prepare for technical interviews.
 
 ## LeetCode Solutions
 
-| No. | Problem | Topic | Difficulty | Solution |
-|---|---|---|---|---|
-| 1 | Two Sum | Array, Hash Map | Easy | [View](Arrays/Two_Sum.cpp) |
+## LeetCode Solutions
+
+| No. | Problem | Topic                        | Difficulty | Solution                     |
+| --- | ------- | ---------------------------- | ---------- | ---------------------------- |
+| 1   | Two Sum | Array, Hash Map              | Easy       | [View](Arrays/Two_Sum.cpp)   |
+| 15  | 3Sum    | Array, Sorting, Two Pointers | Medium     | [View](Arrays/Three_Sum.cpp) |
+| 18  | 4Sum    | Array, Sorting, Two Pointers | Medium     | [View](Arrays/Four_Sum.cpp)  |
 
 ## My Goal
 
@@ -35,5 +40,6 @@ skills and prepare for technical interviews.
 - Prepare for coding interviews.
 
 ## Profile
+
 LeetCode: [My LeetCode Profile](https://leetcode.com/u/Prem_Shelke/)
 GitHub: [My GitHub Profile](https://github.com/shelkeprem2210-tech)
